@@ -10,7 +10,7 @@
   <img alt="Vite" src="https://img.shields.io/badge/Vite-5-4a453c?style=flat-square&logo=vite&logoColor=white">
 </p>
 
-**在线体验**：开启 GitHub Pages 后访问 `https://garyguaninchina.github.io/gaokao-60-poems/`
+**在线体验**：<https://garyguaninchina.github.io/gaokao-60-poems/> ｜ **离线版**：下载仓库根目录的 `index.html`，双击即用
 
 ---
 
